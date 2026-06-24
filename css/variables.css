@@ -1,0 +1,45 @@
+:root {
+  --accent: #3b3486;
+  --accent-hover: #2d2868;
+  --accent-light: #6b5ce7;
+  --accent-glow: rgba(59, 52, 134, 0.15);
+  --accent-soft: rgba(59, 52, 134, 0.08);
+  --gradient-accent: linear-gradient(135deg, #3b3486 0%, #8b5cf6 50%, #e879f9 100%);
+
+  --bg: #fdfcfb;
+  --surface: #ffffff;
+  --surface-alt: #f7f6f4;
+  --surface-glass: rgba(253, 252, 251, 0.88);
+
+  --text: #1c1c28;
+  --text-muted: #5c5c6e;
+  --text-dim: #8e8e9e;
+
+  --border: rgba(28, 28, 40, 0.08);
+  --border-accent: rgba(59, 52, 134, 0.2);
+
+  --chip-bg: #f0eff4;
+  --chip-text: #4a4a5c;
+  --chip-border: rgba(28, 28, 40, 0.06);
+
+  --icon-purple: #ede9fe;
+  --icon-blue: #dbeafe;
+  --icon-teal: #ccfbf1;
+  --icon-orange: #ffedd5;
+  --icon-pink: #fce7f3;
+
+  --cyan: #3b3486;
+  --shadow-sm: 0 2px 8px rgba(59, 52, 134, 0.06);
+  --shadow-md: 0 8px 32px rgba(59, 52, 134, 0.08);
+  --shadow-lg: 0 16px 48px rgba(59, 52, 134, 0.1);
+
+  --nav-height: 72px;
+  --container: 1140px;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}

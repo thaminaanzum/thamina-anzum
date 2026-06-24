@@ -1,0 +1,105 @@
+@media (max-width: 900px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero__visual {
+    order: -1;
+  }
+
+  .hero__portrait-wrap {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .hero__float--2 {
+    left: 0;
+  }
+
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .experience__grid,
+  .education__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-stats {
+    order: -1;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --nav-height: auto;
+  }
+
+  .nav {
+    height: auto;
+    padding: 0.75rem 0;
+  }
+
+  .nav__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.875rem;
+  }
+
+  .nav__center {
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+
+  .nav__links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 1.25rem;
+  }
+
+  .nav__cta {
+    display: flex;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 2.5rem 0 3.5rem;
+  }
+
+  section {
+    padding: 3.5rem 0;
+  }
+
+  .skills__grid,
+  .projects__grid,
+  .certs__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__box {
+    padding: 3rem 1.25rem 2.5rem;
+  }
+
+  .contact__deco {
+    display: none;
+  }
+
+  .contact__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact__btn {
+    justify-content: center;
+  }
+
+  .education__illustration {
+    padding: 2rem;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
